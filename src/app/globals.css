@@ -4069,6 +4069,11 @@ body {
 
   .header__menu.is-open {
     display: flex;
+    max-height: calc(100vh - var(--header-h));
+    max-height: calc(100dvh - var(--header-h));
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
   }
 
   .header.menu-open {
