@@ -3944,28 +3944,28 @@ body.is-ready .mach-detail.reveal.is-in {
 body.is-ready .process-card__bar span { width: 100%; }
 
 
-/* Homepage navbar: keep text readable over the light hero/header area. */
+/* Homepage navbar: keep navigation readable over the dark hero image. */
 .header.home-header:not(.is-scrolled) .logo__text strong {
-  color: var(--ink);
+  color: #fff;
 }
 
 .header.home-header:not(.is-scrolled) .logo__text small {
-  color: var(--muted);
+  color: rgba(255, 255, 255, 0.76);
 }
 
 .header.home-header:not(.is-scrolled) .nav a {
-  color: var(--ink);
+  color: rgba(255, 255, 255, 0.92);
 }
 
 .header.home-header:not(.is-scrolled) .nav a:hover,
 .header.home-header:not(.is-scrolled) .nav a.is-active {
-  color: var(--accent);
-  background: var(--sand);
+  color: #fff;
+  background: rgba(255, 255, 255, 0.14);
 }
 
 .header.home-header:not(.is-scrolled) .btn--ghost {
-  --btn-color: var(--ink);
-  --btn-border: var(--line);
+  --btn-color: #fff;
+  --btn-border: rgba(255, 255, 255, 0.42);
 }
 
 /* =========================================================
