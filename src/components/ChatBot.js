@@ -10,8 +10,8 @@ function uid() {
 }
 
 export default function ChatBot() {
-  // Start open once so the widget is impossible to miss on first visit
-  const [open, setOpen] = useState(true);
+  // Keep the assistant closed until the visitor explicitly opens it.
+  const [open, setOpen] = useState(false);
   const [input, setInput] = useState("");
   const [typing, setTyping] = useState(false);
   const [messages, setMessages] = useState([
