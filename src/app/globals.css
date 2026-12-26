@@ -4076,20 +4076,6 @@ body {
     -webkit-overflow-scrolling: touch;
   }
 
-  /* Homepage mobile menu: keep the full navigation panel anchored to the viewport. */
-  .header.home-header.menu-open .header__menu {
-    position: fixed;
-    top: var(--header-h);
-    right: 0;
-    bottom: 0;
-    left: 0;
-    max-height: none;
-    justify-content: flex-start;
-    overflow-y: auto;
-    overscroll-behavior: contain;
-    -webkit-overflow-scrolling: touch;
-  }
-
   /* The homepage's transparent-header colors must not hide links in its open white menu. */
   .header.home-header.menu-open .header__menu .nav a {
     color: var(--ink);
