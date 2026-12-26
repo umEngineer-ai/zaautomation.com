@@ -4090,6 +4090,22 @@ body {
     -webkit-overflow-scrolling: touch;
   }
 
+  /* The homepage's transparent-header colors must not hide links in its open white menu. */
+  .header.home-header.menu-open .header__menu .nav a {
+    color: var(--ink);
+  }
+
+  .header.home-header.menu-open .header__menu .nav a:hover,
+  .header.home-header.menu-open .header__menu .nav a.is-active {
+    color: var(--accent);
+    background: var(--sand);
+  }
+
+  .header.home-header.menu-open .header__menu .btn--ghost {
+    --btn-color: var(--ink);
+    --btn-border: var(--line);
+  }
+
   .header.menu-open {
     background: #fff;
     box-shadow: 0 10px 30px rgba(16, 20, 28, 0.08);
