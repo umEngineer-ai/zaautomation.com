@@ -30,6 +30,18 @@ export default function Header({ solid = false }) {
   useEffect(() => {
     if (!menuOpen) return;
 
+    // Keep the page behind the mobile navigation from scrolling.
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+
+    return () => {
+      document.body.style.overflow = previousOverflow;
+    };
+  }, [menuOpen]);
+
+  useEffect(() => {
+    if (!menuOpen) return;
+
     const closeOnEscape = (event) => {
       if (event.key === "Escape") setMenuOpen(false);
     };
