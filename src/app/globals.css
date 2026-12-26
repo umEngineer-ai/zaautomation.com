@@ -4077,6 +4077,15 @@ body {
   }
 
   /* The homepage's transparent-header colors must not hide links in its open white menu. */
+  /* Keep homepage brand text visible on the white mobile menu header. */
+  .header.home-header.menu-open .logo__text strong {
+    color: var(--ink);
+  }
+
+  .header.home-header.menu-open .logo__text small {
+    color: var(--muted);
+  }
+
   .header.home-header.menu-open .header__menu .nav a {
     color: var(--ink);
   }
